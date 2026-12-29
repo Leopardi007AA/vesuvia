@@ -1,0 +1,8 @@
+rete.graphml
+cache/
+documenti/
+*[Mm]odulo*
+*[Aa]utocertificazione*
+*.doc
+__pycache__/
+.ipynb_checkpoints/
