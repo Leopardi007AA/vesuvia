@@ -1,26 +1,26 @@
 cod,comune,residenti,auto
-1,Napoli (3 quartieri),,
-2,San Giorgio a Cremano,,
-3,Portici,,
-4,Ercolano,,
-5,Torre del Greco,,
-6,Trecase,,
-7,Torre Annunziata,,
-8,Boscotrecase,,
-9,Boscoreale,,
-10,Pompei,,
-11,Scafati,,
-12,Poggiomarino,,
-13,Terzigno,,
-14,San Giuseppe Vesuviano,,
-15,Palma Campania,,
-16,San Gennaro Vesuviano,,
-17,Nola (Piazzolla),,
-18,Ottaviano,,
-19,Somma Vesuviana,,
-20,Sant'Anastasia,,
-21,Pomigliano (enclave),,
-22,Pollena Trocchia,,
-23,Cercola,,
-24,Massa di Somma,,
-25,San Sebastiano al Vesuvio,,
+1,NAPOLI (parziale),,
+2,S. GIORGIO A C.,41805,25849
+3,PORTICI,51429,28819
+4,ERCOLANO,49505,28600
+5,TORRE DEL GRECO,79397,41207
+6,TRECASE,8580,5046
+7,TORRE ANNUNZIATA,39719,22526
+8,BOSCOTRECASE,9837,6011
+9,BOSCOREALE,25833,16651
+10,POMPEI,23647,14632
+11,SCAFATI,47667,33284
+12,POGGIOMARINO,22618,13639
+13,TERZIGNO,17260,12411
+14,SAN GIUSEPPE V.,30498,21193
+15,PALMA CAMPANIA,16356,10864
+16,S. GENNARO V.,12092,8285
+17,NOLA (parziale),,
+18,OTTAVIANO,23271,16428
+19,SOMMA VESUVIANA,33427,24369
+20,SANT'ANASTASIA,26192,18756
+21,POMIGLIANO (parziale),,
+22,POLLENA TROCCHIA,12694,8820
+23,CERCOLA,16793,11933
+24,MASSA DI SOMMA,4965,3379
+25,SAN SEBASTIANO AL V.,8619,5862

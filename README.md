@@ -28,3 +28,10 @@ A school research project that stress-tests the official Vesuvius evacuation pla
 
 ## Licenze
 Codice: MIT. Dati stradali: © OpenStreetMap contributors (ODbL). Dati del piano: Regione Campania, D.G.R. n. 8/2017.
+
+## Stato dei materiali (31 dicembre 2026)
+I 22 comuni interi nel file `dati/dati_aggiornati.csv` sono stati verificati con i dati ufficiali ISTAT 2025 e ACI 2025. Napoli (parziale), Nola/Piazzolla e Pomigliano (enclave) restano vuoti; il totale dei comuni interi non rappresenta il totale della zona rossa. Metodo e avvertenze sono in `dati/FONTI.md`.
+
+Le coordinate in `dati/raccolta_coordinate_B.csv` sono tutte vuote e non verificate; il file è solo una scheda di raccolta. Contiene 22 cancelli, mentre la guida ne dichiara 21: chiarire l'elenco prima di compilare i punti. `dati/confronto_tempi.csv` è un modello per 10 tragitti, senza coordinate né tempi Google Maps raccolti. Nessuno dei due file è pronto per alimentare o validare una simulazione.
+
+Prima di eseguire e presentare i risultati, completare le coordinate verificate, risolvere la discordanza dei cancelli e controllare le assunzioni/gestione dei dati mancanti nel notebook. In particolare, l'enclave di Pomigliano e alcuni comportamenti del simulatore richiedono revisione; consultare `dati/FONTI.md` e il codice prima di interpretare gli output. Il notebook pulito esistente non è stato sostituito con la copia Colab contenente output.

@@ -1,1 +1,11 @@
-nome,lat_a,lon_a,lat_b,lon_b,google_min
+﻿nome,lat_a,lon_a,lat_b,lon_b,google_min,giorno_feriale,ora
+San Giorgio a Cremano → A3N,,,,,,,03:00
+Portici → A3N,,,,,,,03:00
+Ercolano → A3N,,,,,,,03:00
+Torre del Greco → A3N,,,,,,,03:00
+Torre Annunziata → A3S,,,,,,,03:00
+Pompei → A3S,,,,,,,03:00
+Scafati → A3S,,,,,,,03:00
+Poggiomarino → A30S,,,,,,,03:00
+Ottaviano → A1,,,,,,,03:00
+Somma Vesuviana → A16O,,,,,,,03:00
