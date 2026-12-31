@@ -32,6 +32,14 @@ Codice: MIT. Dati stradali: © OpenStreetMap contributors (ODbL). Dati del piano
 ## Stato dei materiali (31 dicembre 2026)
 I 22 comuni interi nel file `dati/dati_aggiornati.csv` sono stati verificati con i dati ufficiali ISTAT 2025 e ACI 2025. Napoli (parziale), Nola/Piazzolla e Pomigliano (enclave) restano vuoti; il totale dei comuni interi non rappresenta il totale della zona rossa. Metodo e avvertenze sono in `dati/FONTI.md`.
 
-Le coordinate in `dati/raccolta_coordinate_B.csv` sono tutte vuote e non verificate; il file è solo una scheda di raccolta. Contiene 22 cancelli, mentre la guida ne dichiara 21: chiarire l'elenco prima di compilare i punti. `dati/confronto_tempi.csv` è un modello per 10 tragitti, senza coordinate né tempi Google Maps raccolti. Nessuno dei due file è pronto per alimentare o validare una simulazione.
+Le fonti ufficiali elencano 21 cancelli nominali G01–G21. G06 compare in due direzioni, quindi la scheda di localizzazione contiene 22 accessi direzionali. La distinzione è ora esplicitata nei materiali.
 
-Prima di eseguire e presentare i risultati, completare le coordinate verificate, risolvere la discordanza dei cancelli e controllare le assunzioni/gestione dei dati mancanti nel notebook. In particolare, l'enclave di Pomigliano e alcuni comportamenti del simulatore richiedono revisione; consultare `dati/FONTI.md` e il codice prima di interpretare gli output. Il notebook pulito esistente non è stato sostituito con la copia Colab contenente output.
+Il notebook ricerca l’enclave di Pomigliano come la componente separata della geometria comunale che contiene Cutinelli, nel territorio di Sant’Anastasia. La sottrae anche dalle origini di Sant’Anastasia per evitare di contare due volte gli stessi nodi. Il perimetro proviene da OpenStreetMap e non sostituisce una verifica catastale.
+
+`dati/confronto_tempi.csv` contiene dieci confronti Google Maps, con coordinate riproducibili, stime a intervallo, alternative e data/ora di partenza. Sono previsioni future per lunedì 4 gennaio 2027 alle 03:00 CET, non misure sul campo. Alcuni endpoint autostradali restano candidati o ambigui; Maps può risolverli come indirizzi locali vicini.
+
+`dati/raccolta_coordinate_B.csv` riporta ora stato e nota per ogni gate, uscita e controllo. I cancelli e i controlli senza punto puntuale validato hanno lat/lon vuote; le uscite candidate sono esplicitamente marcate. TANG è supportata come nodo/asse Corso Malta, non come singola rampa verificata. Il report per il gruppo è in `dati/REPORT_GRUPPO.md`.
+
+I test automatici mirati su struttura del notebook, geometria Cutinelli, duplicazione delle origini, CSV parziali/intervalli e caso senza candidati sono passati in un virtualenv temporaneo. L’esecuzione completa della simulazione resta subordinata alla convalida geografica.
+
+Il notebook pulito del repository non è stato sostituito dalle copie Colab già presenti. Prima di presentare risultati, il gruppo deve completare le verifiche geografiche e poi eseguire il quaderno in Colab con tutti i punti effettivi.
