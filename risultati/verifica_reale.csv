@@ -1,0 +1,5 @@
+caso,teoria_h,simulatore_h,errore_pct
+Un tratto: T = viaggio + auto/capacità,1.04,1.0361111111111112,-0.37393162393161833
+Strettoia in serie: comanda la capacità minore,2.0555555555555554,2.048611111111111,-0.3378378378378259
+Due strade parallele usate a metà,1.0277777777777777,1.0208333333333333,-0.6756756756756733
+Nessuna coda: T = ultima partenza + viaggio,1.0277777777777777,1.0277777777777777,0.0

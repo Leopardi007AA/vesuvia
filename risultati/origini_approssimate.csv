@@ -1,0 +1,26 @@
+comune,auto,nodo,come
+Napoli (3 quartieri),20412,0.0,fallback nome strada (DA VERIFICARE)
+San Giorgio a Cremano,25673,7124.0,punto confronto_tempi (2 m)
+Portici,27601,5644.0,punto confronto_tempi (7 m)
+Ercolano,26475,599.0,punto confronto_tempi (6 m)
+Torre del Greco,38753,239.0,punto confronto_tempi (269 m)
+Trecase,4933,1496.0,fallback nome strada (DA VERIFICARE)
+Torre Annunziata,21160,239.0,punto confronto_tempi (269 m)
+Boscotrecase,5612,,NON RISOLTO
+Boscoreale,15006,,NON RISOLTO
+Pompei,13831,2393.0,punto confronto_tempi (9 m)
+Scafati,31377,6573.0,punto confronto_tempi (6 m)
+Poggiomarino,11424,830.0,punto confronto_tempi (6 m)
+Terzigno,11542,,NON RISOLTO
+San Giuseppe Vesuviano,18829,7124.0,punto confronto_tempi (2 m)
+Palma Campania,9315,,NON RISOLTO
+San Gennaro Vesuviano,7591,7124.0,punto confronto_tempi (2 m)
+Nola (Piazzolla),1331,47.0,fallback nome strada (DA VERIFICARE)
+Ottaviano,15536,1559.0,punto confronto_tempi (2 m)
+Somma Vesuviana,21985,588.0,punto confronto_tempi (3 m)
+Sant'Anastasia,17661,,NON RISOLTO
+Pomigliano (enclave),137,463.0,fallback nome strada (DA VERIFICARE)
+Pollena Trocchia,8544,,NON RISOLTO
+Cercola,11362,463.0,fallback nome strada (DA VERIFICARE)
+Massa di Somma,3185,,NON RISOLTO
+San Sebastiano al Vesuvio,6167,7124.0,punto confronto_tempi (2 m)
